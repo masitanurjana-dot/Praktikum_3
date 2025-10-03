@@ -1,0 +1,109 @@
+body {
+    background: linear-gradient(white, rgb(117, 184, 218)); /* Latar belakang gradasi putih → biru muda */
+    /* background-color: beige */ /* Alternatif jika mau warna solid */
+    font-family: arial, sans-serif; /* Font default untuk seluruh halaman */
+    margin-top: 50px;  /* Jarak atas halaman */
+    margin-left: 30px; /* Jarak kiri halaman */
+}
+
+h1 {
+    text-align: center; /* Judul rata tengah */
+    color: rgb(87, 142, 245); /* Warna teks biru */
+    text-shadow: 2px 2px 4px #9edaf4; /* Efek bayangan pada teks */
+}
+
+h2 {
+    color: rgb(87, 142, 245); /* Warna teks biru */
+    font-size: 25px; /* Ukuran teks */
+}
+
+h3 {
+    color: rgb(87, 142, 245); /* Sama dengan h2, hanya contoh beda heading */
+    font-size: 25px;
+}
+
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Font khusus paragraf */
+    font-size: large; /* Ukuran teks lebih besar */
+    color: rgb(84, 108, 204); /* Warna teks biru agak gelap */
+}
+
+#highlight {
+    color: rgb(84, 108, 204); /* Warna teks */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    /* Font khusus untuk ID highlight */
+}
+
+.fancy {
+    font-style: italic; /* Teks miring */
+    color: rgb(84, 108, 204); /* Warna biru */
+}
+
+.example {
+    font-family: Arial, Helvetica, sans-serif; /* Font */
+    font-style: italic; /* Teks miring */
+    font-size: larger; /* Ukuran lebih besar */
+    color: rgb(84, 108, 204); /* Warna biru */
+}
+
+ul.listsatu {
+    background-color: rgb(121, 199, 247); /* Warna background list */
+    margin: 10px 5px 5px 10px; /* Atur jarak luar */
+    list-style-type: lower-alpha; /* Tipe bullet jadi huruf a, b, c */
+    list-style-position: inside; /* Bullet berada di dalam area list */
+    padding: 10px; /* Jarak dalam */
+    border-radius: 10px; /* Sudut membulat */
+    color: #226987; /* Warna teks */
+}
+
+ol.listdua {    
+    background-color: rgb(121, 199, 247); /* Sama dengan ul tapi untuk ordered list */
+    margin: 10px 5px 5px 10px;
+    list-style-type: lower-alpha; /* Nomor urut jadi a, b, c */
+    list-style-position: inside;
+    padding: 10px;
+    border-radius: 10px;
+    color: #226987;
+}
+
+.section1 {
+    background-color: #9edaf4; /* Warna biru muda */
+    padding: 10px; /* Jarak dalam */
+    list-style-position: inside;
+    border-radius: 20px; /* Sudut membulat */
+}
+
+.mark {
+    background-color: #51b8e4; /* Highlight teks dengan biru cerah */
+    font-style: italic; /* Miring */
+    font-weight: bold; /* Tebal */
+    padding: 3px 5px; /* Spasi dalam agar kelihatan seperti highlight */
+}
+
+.animate-text {
+   color: #3594bd; /* Warna awal teks */
+   font-size: 50px; /* Ukuran besar */
+   animation: pulse 3s infinite; /* Animasi bernama "pulse", durasi 3 detik, berulang tanpa henti */
+}
+
+/* Keyframes untuk animasi pulse (warna berubah-ubah) */
+@keyframes pulse {
+    0% {color: #9edaf4} /* Awal: biru muda */
+    50% {color: rgb(84, 108, 204);} /* Tengah: biru gelap */
+    100% {color: #226987;} /* Akhir: biru tua */
+}
+
+a.btn {
+    display: inline-block; /* Supaya link bisa diperlakukan seperti tombol */
+    background-color: rgb(172, 215, 253); /* Warna tombol */
+    color: rgb(84, 108, 204); /* Warna teks tombol */
+    text-decoration: dashed; /* Gaya garis bawah (jarang dipakai, biasanya none/underline) */
+    padding: 10px; /* Spasi dalam */
+    border-radius: 20px; /* Sudut membulat */
+    transition: 0.3s; /* Efek transisi saat hover (halus) */
+}
+
+a.btn:hover {
+    background-color: #73b7d4; /* Warna tombol saat diarahkan mouse */
+    transform: scale(1.1); /* Membesarkan tombol sedikit saat hover */
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html> <!-- Menentukan dokumen ini menggunakan HTML5 -->
+<html lang="id"> <!-- Awal dokumen HTML, bahasa Indonesia -->
+<head>
+  <meta charset="UTF-8"> <!-- Mengatur encoding karakter ke UTF-8 agar mendukung semua simbol & emoji -->
+  <title>Praktikum CSS - Eksternal Style</title> <!-- Judul halaman yang muncul di tab browser -->
+
+  <!-- Menghubungkan file CSS eksternal bernama style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> <!-- Isi konten halaman dimulai di sini -->
+
+  <!-- Judul utama -->
+  <h1>✨ Selamat Datang di Praktikum CSS ✨</h1>
+
+  <!-- Contoh penggunaan External CSS -->
+  <h2>External CSS</h2>
+  <p>Contoh <span class="fancy">External Style</span> pada halaman ini.</p>
+  <!-- <span> dipakai untuk memberi style pada teks tertentu, class "fancy" diatur dari CSS -->
+
+  <!-- Contoh penggunaan Inline CSS -->
+  <h3>Inline CSS</h3>
+  <!-- Inline CSS = CSS ditulis langsung di atribut "style" dalam elemen HTML -->
+  <p>Ini contoh teks dengan <b>Inline CSS</b>.</p>
+  <!-- <b> membuat teks tebal -->
+
+  <!-- Contoh penggunaan selector ID & Class -->
+  <h2>Selector</h2>
+  <p id="highlight">Ini teks dengan selector <b>ID</b>.</p>
+  <!-- id="highlight" dipakai untuk elemen unik -->
+  <p class="fancy">Ini teks dengan selector <b>Class</b>.</p>
+  <!-- class="fancy" bisa digunakan untuk banyak elemen -->
+
+  <!-- Contoh font properties -->
+  <h2>Font Properties</h2>
+  <p class="example">Ini contoh penggunaan font properties.</p>
+  <!-- class="example" akan diatur tampilannya di CSS (misalnya font-size, font-family, warna) -->
+
+  <!-- Contoh styling list -->
+  <h2>List Styling</h2>
+  <ul class="listsatu"> <!-- Unordered List (bullet) dengan class khusus -->
+    <li>Apel</li>
+    <li>Pisang</li>
+    <li>Mangga</li>
+  </ul>
+
+  <ol class="listdua"> <!-- Ordered List (angka) dengan class khusus -->
+    <li>Mobil</li>
+    <li>Motor</li>
+    <li>Sepeda</li>
+  </ol>
+
+  <!-- Contoh penggunaan Div & Span -->
+  <h2>Span & Div</h2>
+  <div class="section1"> <!-- Div sebagai container/pembungkus -->
+    <p>Ini contoh penggunaan <span class="mark">Span</span> di dalam <b>Div</b>.</p>
+    <!-- <span class="mark"> digunakan untuk menandai teks tertentu agar beda style -->
+  </div>
+
+  <!-- Contoh warna & animasi -->
+  <h2>Warna dan Animasi</h2>
+  <p class="animate-text">Teks ini akan berkedip dengan animasi 🎉</p>
+  <!-- class="animate-text" biasanya dikaitkan dengan animasi di CSS menggunakan @keyframes -->
+
+  <!-- Link dengan style seperti tombol -->
+  <a href="https://youtu.be/dQw4w9WgXcQ?si=3py4kSISzCJnyXq4" target="_blank" class="btn">Klik Aku!</a>
+  <!-- href = alamat tujuan, target="_blank" = buka di tab baru, class="btn" = styled tombol -->
+
+</body>
+</html> <!-- Penutup dokumen HTML -->
